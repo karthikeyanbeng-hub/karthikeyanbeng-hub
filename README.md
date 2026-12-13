@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 <h1 data-importer="text" align="center">Hey 👋 I'm Karthikeyan...</h1>
+<h3 data-importer="text" align="center">Cybersecurity Student</h3>
 
 ###
 
